@@ -1,0 +1,26 @@
+# Large source images: never commit these
+*.tif
+*.tiff
+*.TIF
+*.TIFF
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+*.gif
+*.avif
+*.heif
+Full-Res-For-Print.tif
+
+# Local scratch/dev output
+viewer/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
