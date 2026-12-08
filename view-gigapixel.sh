@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: BSD-3-Clause
 # Launch the full-resolution gigapixel viewer.
 set -euo pipefail
 

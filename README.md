@@ -1,5 +1,7 @@
 # Gigapixel Viewer
 
+[![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg)](LICENSE)
+
 A GPU-powered pan/zoom viewer for **gigapixel images** that keeps the entire
 image at **full resolution in VRAM**. No tile pyramid, no mipmaps, no
 level-of-detail switching: every view is sampled from the same full-resolution
@@ -89,4 +91,8 @@ deliberate cost of refusing level-of-detail.
 
 ## License
 
-No license has been added yet.
+BSD 3-Clause. See [LICENSE](LICENSE).
+
+You may use, modify, and redistribute this software, including commercially and
+in closed-source projects. Redistributions must keep the copyright notice, and
+you may not use the author's name to endorse a derivative without permission.

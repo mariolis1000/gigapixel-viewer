@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: BSD-3-Clause
 """
 view_gigapixel.py - pan/zoom viewer for huge images.
 

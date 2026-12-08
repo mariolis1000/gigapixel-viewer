@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: BSD-3-Clause
 # Install/refresh the "Gigapixel Viewer" application entry and icon for the
 # current user, so it appears in file managers' "Open With" menus.
 set -euo pipefail
